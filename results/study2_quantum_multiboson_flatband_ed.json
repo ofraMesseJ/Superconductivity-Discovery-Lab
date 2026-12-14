@@ -1,0 +1,174 @@
+{
+  "study": "Study II: Quantum Multi-Boson Retardation & 4-Fermion Stability ED",
+  "disjoint_size_consistency": {
+    "product_fock_diff_meV": 0.0,
+    "converged_global_diff_meV": 0.00026043376433193544,
+    "naive_n2p_eq_1_starvation_error_meV": 1.3702
+  },
+  "kagome_27site_retardation_scan": [
+    {
+      "lambda_eV": 0.24,
+      "omega_boson_meV": 140.0,
+      "eta_retardation": 1.7143,
+      "E1_eV": -3.101059,
+      "E2_eV": -6.177044,
+      "E_bind_meV": -25.075,
+      "stiffness_hbar2_over_Ma2_meV": 10.574
+    },
+    {
+      "lambda_eV": 0.24,
+      "omega_boson_meV": 250.0,
+      "eta_retardation": 0.96,
+      "E1_eV": -3.121669,
+      "E2_eV": -6.230715,
+      "E_bind_meV": -12.622,
+      "stiffness_hbar2_over_Ma2_meV": 12.291
+    },
+    {
+      "lambda_eV": 0.24,
+      "omega_boson_meV": 450.0,
+      "eta_retardation": 0.5333,
+      "E1_eV": -3.144977,
+      "E2_eV": -6.291596,
+      "E_bind_meV": 1.641,
+      "stiffness_hbar2_over_Ma2_meV": 13.917
+    },
+    {
+      "lambda_eV": 0.24,
+      "omega_boson_meV": 800.0,
+      "eta_retardation": 0.3,
+      "E1_eV": -3.171114,
+      "E2_eV": -6.358172,
+      "E_bind_meV": 15.943,
+      "stiffness_hbar2_over_Ma2_meV": 15.125
+    },
+    {
+      "lambda_eV": 0.24,
+      "omega_boson_meV": 900.0,
+      "eta_retardation": 0.2667,
+      "E1_eV": -3.17701,
+      "E2_eV": -6.372791,
+      "E_bind_meV": 18.772,
+      "stiffness_hbar2_over_Ma2_meV": 15.304
+    },
+    {
+      "lambda_eV": 0.24,
+      "omega_boson_meV": 1200.0,
+      "eta_retardation": 0.2,
+      "E1_eV": -3.19236,
+      "E2_eV": -6.410094,
+      "E_bind_meV": 25.374,
+      "stiffness_hbar2_over_Ma2_meV": 15.632
+    },
+    {
+      "lambda_eV": 0.3,
+      "omega_boson_meV": 140.0,
+      "eta_retardation": 2.1429,
+      "E1_eV": -3.118458,
+      "E2_eV": -6.219773,
+      "E_bind_meV": -17.143,
+      "stiffness_hbar2_over_Ma2_meV": 11.917
+    },
+    {
+      "lambda_eV": 0.3,
+      "omega_boson_meV": 250.0,
+      "eta_retardation": 1.2,
+      "E1_eV": -3.144274,
+      "E2_eV": -6.287566,
+      "E_bind_meV": -0.982,
+      "stiffness_hbar2_over_Ma2_meV": 13.973
+    },
+    {
+      "lambda_eV": 0.3,
+      "omega_boson_meV": 450.0,
+      "eta_retardation": 0.6667,
+      "E1_eV": -3.173991,
+      "E2_eV": -6.366206,
+      "E_bind_meV": 18.224,
+      "stiffness_hbar2_over_Ma2_meV": 15.994
+    },
+    {
+      "lambda_eV": 0.3,
+      "omega_boson_meV": 800.0,
+      "eta_retardation": 0.375,
+      "E1_eV": -3.207575,
+      "E2_eV": -6.453427,
+      "E_bind_meV": 38.277,
+      "stiffness_hbar2_over_Ma2_meV": 17.609
+    },
+    {
+      "lambda_eV": 0.3,
+      "omega_boson_meV": 900.0,
+      "eta_retardation": 0.3333,
+      "E1_eV": -3.215149,
+      "E2_eV": -6.472637,
+      "E_bind_meV": 42.338,
+      "stiffness_hbar2_over_Ma2_meV": 17.868
+    },
+    {
+      "lambda_eV": 0.3,
+      "omega_boson_meV": 1200.0,
+      "eta_retardation": 0.25,
+      "E1_eV": -3.23484,
+      "E2_eV": -6.521615,
+      "E_bind_meV": 51.936,
+      "stiffness_hbar2_over_Ma2_meV": 18.38
+    }
+  ],
+  "boson_cutoff_convergence": [
+    {
+      "n_1p": 1,
+      "n_2p": 2,
+      "dim_2p": 2160,
+      "E_bind_meV": 36.3178
+    },
+    {
+      "n_1p": 2,
+      "n_2p": 4,
+      "dim_2p": 10080,
+      "E_bind_meV": 29.4056
+    },
+    {
+      "n_1p": 3,
+      "n_2p": 6,
+      "dim_2p": 30240,
+      "E_bind_meV": 25.6804
+    }
+  ],
+  "four_fermion_topology_comparison": [
+    {
+      "topology": "On-Site Holstein",
+      "E_bind_meV": -113.36,
+      "stiffness_2p_meV": 108.49,
+      "U_bpbp_E4_minus_2E2_eV": 1.0526,
+      "D_s_4p_meV": -2.27
+    },
+    {
+      "topology": "Hexagon Monopole",
+      "E_bind_meV": 597.1,
+      "stiffness_2p_meV": 87.03,
+      "U_bpbp_E4_minus_2E2_eV": -0.7985,
+      "D_s_4p_meV": 177.2
+    },
+    {
+      "topology": "Unbalanced Zero-Monopole",
+      "E_bind_meV": 424.75,
+      "stiffness_2p_meV": 46.5,
+      "U_bpbp_E4_minus_2E2_eV": 1.8257,
+      "D_s_4p_meV": -14.29
+    },
+    {
+      "topology": "Hexagon B2g Zero-Monopole",
+      "E_bind_meV": 74.14,
+      "stiffness_2p_meV": 53.67,
+      "U_bpbp_E4_minus_2E2_eV": 1.3597,
+      "D_s_4p_meV": 81.66
+    }
+  ],
+  "many_body_summary": {
+    "b2g_passes_binding": true,
+    "b2g_passes_pair_repulsion": true,
+    "b2g_passes_4p_stiffness": true,
+    "monopole_fails_phase_separation": true
+  }
+}

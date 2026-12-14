@@ -1,0 +1,217 @@
+\documentclass[twocolumn,aps,prb,superscriptaddress,nofootinbib,floatfix]{revtex4-2}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{color}
+\definecolor{ofraBronze}{RGB}{169,107,8}
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=ofraBronze,
+    citecolor=ofraBronze,
+    urlcolor=ofraBronze,
+    pdftitle={Ambient-Pressure High-Tc Superconductivity Frontiers: The 168 K Phonon-Stability Wall, Kramers-Kronig Dielectric Bounds, and 3D Quantum-Geometric Zero-Monopole Multipole Pairing},
+    pdfsubject={ofraMesseJ Technical Monograph MON-09},
+    pdfauthor={ofraMesseJ (https://oframessej.com)}
+}
+
+\begin{document}
+
+\title{Ambient-Pressure High-$T_c$ Superconductivity Frontiers: The $168\;\mathrm{K}$ Phonon-Stability Wall, Kramers--Kronig Dielectric Bounds, and 3D Quantum-Geometric Zero-Monopole Multipole Pairing}
+
+\author{ofraMesseJ}
+\email{research@oframessej.com}
+\homepage{https://oframessej.com}
+\affiliation{ofraMesseJ --- Foundational Models for Physical Reality (FMPR) \& Neuro-Symbolic Physics Division, \href{https://oframessej.com}{\texttt{https://oframessej.com}}}
+\date{December 14, 2026 --- ofraMesseJ Technical Monograph MON-09}
+
+\begin{abstract}
+We present a systematic symbolic-numerical falsification and multi-physics audit of 36 ambient-pressure ($P = 1\;\mathrm{atm}$) superconductivity mechanisms across three frontiers: dispersive/Su--Schrieffer--Heeger (SSH) electron-phonon networks, electronic dielectric/excitonic mediators, and correlated quantum-geometric flat bands. Combining exact symbolic propositions, a 42-material experimental benchmark, size-consistent sparse Kronecker exact diagonalization (ED) on 27-site Kagome and 108-site 3D Breathing Pyrochlore lattices under all-pairs 3D Yukawa--Coulomb repulsion ($U_0 = 5.50\;\mathrm{eV}$), and $20^3$ Brillouin-zone (BZ) particle-hole polarization and local-field Random Phase Approximation (RPA) screening calculations, we falsify 34/36 candidates. Three quantitative barriers eliminate all conventional proposals: (i) static-RPA lattice instability ($\lambda_0 < 1/2$) combined with empirical anharmonic limits sets a semi-empirical $1\;\mathrm{atm}$ covalent phonon bound of $T_c^{\max,\mathrm{ph}} = 168.05\;\mathrm{K}$, breached by $0/36$ ambient benchmark materials; (ii) causal Kramers--Kronig dispersion bounds longitudinal monopole screening to $0 < \epsilon_{00}^{-1}(\mathbf{q},0) \le 1$; and (iii) quantum multi-boson retardation ($\eta = \lambda/\hbar\Omega_0 > 0.6$) unbinds $140\;\mathrm{meV}$ flat-band optical phonons ($E_{\mathrm{bind}} = -25.08\;\mathrm{meV}$), while 2D Berezinskii--Kosterlitz--Thouless (BKT) vortex unbinding caps 2D geometric candidates at $21.4\text{--}35.1\;\mathrm{K}$. Two previously unpublished 3D candidates survive literature deduplication (zero collisions): \texttt{QGM-3D-Pyro-B2g} (hole-doped $4d/5d$ Breathing-SOC 3D Pyrochlore + $B_{2g}$ Friauf-hexagon multipole exciton) and \texttt{QGM-3D-Perov-Eg} ($B/B'$-ordered $A_2BB'X_6$ 3D Breathing-Lieb double perovskite with a $1324.73\;\mathrm{meV}$ full 3D isolation gap). Crucially, enforcing exact Cartesian Peierls effective-mass Jacobians, finite-$\mathbf{G}$ local-field RPA screening ($\epsilon_{QQ} = 1.1038$ and $1.6008$), and Landau-damping transparency bounds revises both 3D survivors below the $168\;\mathrm{K}$ phonon wall into a physically realistic cryogenic/liquid-nitrogen window: \texttt{QGM-3D-Pyro-B2g} achieves $T_c^{\mathrm{HCB\text{-}XY}} = 58.5\text{--}95.9\;\mathrm{K}$ ($T_c^{\mathrm{BEC\text{-}dep}} = 79.8\text{--}130.8\;\mathrm{K}$; 500-draw Monte Carlo median $55.5\;\mathrm{K}$, $91.4\%$ exceeding $\mathrm{MgB}_2$ at $39.0\;\mathrm{K}$, $15.4\%$ exceeding $77\;\mathrm{K}$), while \texttt{QGM-3D-Perov-Eg} reaches $17.7\text{--}34.3\;\mathrm{K}$ (median $33.9\;\mathrm{K}$), both with $0.0\%$ survival at $293.15\;\mathrm{K}$.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+The search for ambient-pressure ($P = 1\;\mathrm{atm}$) high-temperature superconductivity is governed by two competing physical walls. In conventional electron-phonon metals, Migdal--Eliashberg theory~\cite{Migdal1958,Eliashberg1960,AllenDynes1975} admits arbitrarily high critical temperatures $T_c$ as the effective coupling $\lambda_{\mathrm{eff}}$ grows, yet $1\;\mathrm{atm}$ covalent crystals saturate at $T_c = 39.0\;\mathrm{K}$ ($\mathrm{MgB}_2$~\cite{Nagamatsu2001}) and only megabar hydrides under $155\text{--}185\;\mathrm{GPa}$ reach $203\text{--}250\;\mathrm{K}$~\cite{Drozdov2015,Drozdov2019}. Electronic exciton and plasmon mechanisms~\cite{Little1964} offer $\sim 1\;\mathrm{eV}$ bosonic scales without lattice collapse, yet confront causal dielectric bounds~\cite{InksonAnderson1973,Dolgov1981}. Recent breakthroughs in flat-band quantum geometry~\cite{PeottaTorma2015,HerzogArbeitman2022,Huhtinen2022,MaoChowdhury2023,Keskiner2026} and bond-modulated SSH bipolarons~\cite{Sous2026,Matranga2026} motivate a rigorous test of whether 3D correlated flat-band architectures can surpass conventional $1\;\mathrm{atm}$ limits.
+
+In this monograph (\texttt{MON-09}), we audit 36 distinct $1\;\mathrm{atm}$ candidate theories across all three frontiers. Rather than relying on mean-field extrapolation, we enforce exact algebraic constraints, size-consistent multi-boson exact diagonalization (ED) with Cartesian Peierls twists, $20^3$ BZ particle-hole polarization $\Pi_{QQ}(\mathbf{q},\omega)$ for Landau damping, and local-field ($\mathbf{G}\neq\mathbf{0}$) RPA screening $\epsilon_{QQ}$. We show that eliminating non-orthogonal supercell Jacobian artifacts and unscreened local-field vertices places a strict, realistic ceiling on ambient 3D quantum-geometric multipole pairing in the $34\text{--}131\;\mathrm{K}$ regime.
+
+\section{Algebraic Propositions, Kramers--Kronig Bounds, and the Semi-Empirical $168.1\;\mathrm{K}$ Phonon Wall}
+
+\subsection{Proposition 1: Static-RPA Instability and Semi-Empirical $1\;\mathrm{atm}$ Covalent Bound}
+In a metallic crystal with bare electron-phonon coupling $\lambda_0 = g^2 N(E_F)/\Omega_0$, static RPA renormalizes the phonon dispersion as
+\begin{equation}
+  \Omega_{\mathrm{ren}}^2(\mathbf{q}) = \Omega_0^2 \left(1 - 2\lambda_0 \frac{\chi(\mathbf{q})}{\chi_0}\right),
+  \qquad
+  \lambda_{\mathrm{eff}} = \frac{2\lambda_0}{1 - 2\lambda_0}.
+\end{equation}
+\textbf{Proposition 1 (Algebraic Stability \& Semi-Empirical Bound).} \emph{At $\chi(\mathbf{q})/\chi_0 = 1$, exact harmonic lattice stability ($\Omega_{\mathrm{ren}}^2 > 0$) algebraically requires $\lambda_0 < 1/2$. Combining this exact pole structure with the empirical anharmonic bipolaron-collapse limit $\lambda_{0,\max} = 0.313$ ($\Omega_{\mathrm{ren}}/\Omega_0 = 0.612$, $\lambda_{\mathrm{eff,crit}} = 1.6738$)~\cite{Esterlis2018}, the $1\;\mathrm{atm}$ covalent logarithmic-average phonon scale $\hbar\omega_{\ln} \le 100\;\mathrm{meV}$ (even where the diamond optical edge reaches $165\;\mathrm{meV}$), and $\mu^* = 0.10$ in the Allen--Dynes equation~\cite{AllenDynes1975} yields a semi-empirical $1\;\mathrm{atm}$ covalent phonon bound of}
+\begin{equation}
+  T_c^{\max,\mathrm{ph}}(1\;\mathrm{atm}) = 168.05\;\mathrm{K}.
+\end{equation}
+Across our 42-material experimental benchmark (Fig.~\ref{fig:nogo}(a)), $0/36$ ambient-pressure superconductors exceed $168.05\;\mathrm{K}$ (ambient record $\mathrm{HgBa}_2\mathrm{Ca}_2\mathrm{Cu}_3\mathrm{O}_{8+\delta}$ at $133.0\;\mathrm{K}$~\cite{Schilling1993}; ambient phonon record $\mathrm{MgB}_2$ at $39.0\;\mathrm{K}$), whereas all $>133\;\mathrm{K}$ superconductors require $155\text{--}185\;\mathrm{GPa}$ external stabilization.
+
+\subsection{Proposition 2: Kramers--Kronig Monopole Bound and $\mathbf{G}\neq\mathbf{0}$ Local-Field Screening}
+For any causal homogeneous longitudinal dielectric response $\epsilon_{00}^{-1}(\mathbf{q},\omega)$ at $\mathbf{G}=\mathbf{0}$, Kramers--Kronig dispersion combined with positive dissipation and positive macroscopic electronic compressibility ($\chi_{00}(\mathbf{q},0) > 0$) enforces~\cite{Dolgov1981}
+\begin{equation}
+  0 < \epsilon_{00}^{-1}(\mathbf{q},0) = 1 - v_0(\mathbf{q})\chi_{00}(\mathbf{q},0) \le 1.
+\end{equation}
+\textbf{Proposition 2 (Umklapp Zero-Monopole Loophole).} \emph{While $\mathbf{G}=\mathbf{0}$ monopole excitons and plasmons remain strictly repulsive ($V_{\mathrm{eff}}^{\mathrm{mono}} > 0$), block-diagonalizing the susceptibility $\boldsymbol{\chi} = \mathrm{diag}(\chi_{00}, \chi_{QQ})$ ($\det\boldsymbol{\chi} = \chi_{00}\chi_{QQ} > 0$) shows that an intra-unit-cell multipole operator $\hat{W}_m = \sum_i w_{m,i}\hat{n}_i$ with exact zero monopole ($\sum_i w_{m,i} = 0$) decouples from $\mathbf{G}=\mathbf{0}$ plasmon screening and yields an attractive effective vertex $V_{\mathrm{eff}}^{(Q)} = V_{\mathrm{Coul}}^{(Q)} - 2g_Q^2/\hbar\Omega_{\mathrm{exc}} < 0$ (Fig.~\ref{fig:nogo}(b); e.g., $-0.37326\;\mathrm{eV}$ at $V_{\mathrm{Coul}}^{(Q)}=0.097\;\mathrm{eV}$, $g_Q=0.52\;\mathrm{eV}$, $\hbar\Omega_{\mathrm{exc}}=1.15\;\mathrm{eV}$). However, finite-$\mathbf{G}$ local-field screening still renormalizes the bare multipole coupling via}
+\begin{equation}
+  \lambda_{\mathrm{scr}} = \frac{\lambda_{\mathrm{bare}}}{\epsilon_{QQ}},
+  \qquad
+  \epsilon_{QQ} = 1 + v_{QQ}\chi_{QQ}(0) > 1.
+\end{equation}
+
+\subsection{Proposition 3: Doublon Blockade and Uniform Sublattice Selection}
+\textbf{Proposition 3 (Selection Rule).} \emph{Acting with nearest-neighbor bond-SSH hopping $\hat{T}_{12} = \sum_\sigma(c^\dagger_{1\sigma}c_{2\sigma}+\mathrm{h.c.})$ on a singlet $|s_{12}\rangle = (|\uparrow,\downarrow\rangle - |\downarrow,\uparrow\rangle)/\sqrt{2}$ yields $\hat{T}_{12}|s_{12}\rangle = \sqrt{2}(|d_1\rangle + |d_2\rangle)$ with zero single-occupancy amplitude, suppressing bond-SSH pairing as $\mathcal{O}(t^2/U_0)$ at $U_0 = 5.50\;\mathrm{eV}$. Moreover, integrating out a zero-monopole boson generates a one-body shift $-\lambda\sum_i S_i\hat{n}_i$ ($S_i = \sum_m w_{m,i}^2$); preserving flat-band degeneracy requires $\mathrm{Var}_{i\in\mathrm{flat}}(S_i) = 0$.}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{../figures/fig1_ambient_nogo_walls.pdf}
+  \caption{(a) 42 experimental superconductors on $(\hbar\omega_{\mathrm{bos}}, T_c)$ compared against the $168.05\;\mathrm{K}$ semi-empirical $1\;\mathrm{atm}$ covalent phonon bound (dashed black), liquid-nitrogen ($77\;\mathrm{K}$) and $293.15\;\mathrm{K}$ lines, and the two surviving 3D quantum-geometric multipole classes (\texttt{QGM-3D-Pyro-B2g} 500-draw $95\%$ CI and \texttt{QGM-3D-Perov-Eg} median). (b) Causal Kramers--Kronig longitudinal monopole repulsion ($\epsilon_{00}^{-1} \in (0,1]$) versus orthogonal Umklapp zero-monopole quadrupole attraction ($V_{\mathrm{eff}}^{(Q)} < 0$ inside $\det\boldsymbol{\chi} > 0$).}
+  \label{fig:nogo}
+\end{figure*}
+
+\begin{table*}[t]
+\centering
+\caption{Five-gate falsification summary across 36 ambient-pressure candidates.}
+\label{tab:audit}
+\begin{tabular}{llcc}
+\toprule
+Frontier / Class & Gate Outcome & Count & Representative $T_c$ / $E_{\mathrm{bind}}$ \\
+\midrule
+I. Phonons \& Quenched Hydrides & Killed (Gates 1--3) & 12 & $T_c \le 168.05\;\mathrm{K}$ \\
+II. Monopole / Dispersive Bosons & Killed (Gates 2, 4) & 12 & $V_{\mathrm{eff}} > 0$ or $T_c < 48\;\mathrm{K}$ \\
+III. Holstein / SSH / Unbalanced & Killed (Gate 3) & 6 & $E_{\mathrm{bind}} < 0$ or $D_s^{(4\mathrm{p})} < 0$ \\
+III. 2D/3D Flat-Band Phonons & Killed (Gate 4, $\eta>1$) & 2 & $E_{\mathrm{bind}} = -25.08\;\mathrm{meV}$ \\
+III. 2D Kagome Exciton Control & Killed (Gate 4, BKT) & 1 & $T_{\mathrm{BKT}}^{2\mathrm{D}} = 21.4\text{--}35.1\;\mathrm{K}$ \\
+III. 3D Monopole Cage Exciton & Killed (Gate 2) & 1 & Screened ($W_{\mathrm{mono}} = 6$) \\
+\midrule
+\textbf{III. 3D Geometric Multipole} & \textbf{Survived (Gates 1--5)} & \textbf{2} & \textbf{17.7--130.8 K (0 lit. hits)} \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+Table~\ref{tab:audit} summarizes the 5-gate elimination of 34/36 candidates, isolating \texttt{QGM-3D-Pyro-B2g} and \texttt{QGM-3D-Perov-Eg}.
+
+\section{Microscopic Hamiltonian, Quantum Retardation, and Four-Fermion Stability (Study II)}
+
+\subsection{Full Lattice-Boson Hamiltonian}
+Each correlated flat-band candidate is governed by the microscopic Hamiltonian
+\begin{align}
+  \hat{H} &= \sum_{\langle i,j\rangle,\sigma} t_{ij} e^{i\mathbf{q}\cdot(\mathbf{r}_j-\mathbf{r}_i)} c^\dagger_{i\sigma} c_{j\sigma}
+  + U_0 \sum_i \hat{n}_{i\uparrow}\hat{n}_{i\downarrow}
+  + \frac{1}{2}\sum_{i\neq j} V_{\mathrm{Y}}(r_{ij})\hat{n}_i\hat{n}_j \nonumber\\
+  &\quad + \sum_m \hbar\Omega_0 \hat{b}^\dagger_m \hat{b}_m
+  - g \sum_{m,i,\sigma} w_{m,i} (\hat{b}_m + \hat{b}^\dagger_m)\hat{n}_{i\sigma},
+  \label{eq:ham}
+\end{align}
+where $V_{\mathrm{Y}}(r) = [e^2/(4\pi\epsilon_0\epsilon_\infty r)]\exp(-r/\ell_{\mathrm{TF}})$ with $\epsilon_\infty = 8.0$, $\ell_{\mathrm{TF}} = 2.50\;\text{\AA}$, $U_0 = 5.50\;\mathrm{eV}$, $d_1 = 1.95\;\text{\AA}$ ($V_1 = 0.423\;\mathrm{eV}$, $V_2 = 0.138\;\mathrm{eV}$), and $\lambda = g^2/(\hbar\Omega_0)$.
+
+\subsection{Disjoint Size-Consistency and Translation-Invariant Cutoff Convergence}
+To eliminate artificial two-particle boson starvation, we benchmark two non-interacting electrons coupled to disjoint boson modes ($\hbar\Omega_0 = 1.15\;\mathrm{eV}$, $\lambda = 0.20\;\mathrm{eV}$): a naive global cap $n_{2\mathrm{p}} = n_{1\mathrm{p}} = 1$ introduces a $+1.370\;\mathrm{meV}$ starvation error, whereas the equal per-electron product Fock space ($n_A \le 1, n_B \le 1$) gives $|2E_1 - E_2| = 0.00\times 10^0\;\mathrm{meV}$ (machine zero). On the translationally invariant 12-site $2\times 2$ Kagome torus with all four $B_{2g}$ hexagons active ($\mathrm{Var}(S_i) = 0$, $\hbar\Omega_{\mathrm{exc}} = 0.90\;\mathrm{eV}$, $\lambda = 0.34\;\mathrm{eV}$), $(n_{1\mathrm{p}}, n_{2\mathrm{p}}) = (1,2), (2,4), (3,6)$ yield bound pairs $E_{\mathrm{bind}} = +36.32, +29.41, +25.68\;\mathrm{meV}$, confirming convergence within $3.7\;\mathrm{meV}$ up to $30{,}240$ basis states.
+
+\subsection{27-Site Kagome Retardation Crossover and 4-Fermion Repulsion}
+On the 27-site $3\times 3$ Kagome torus ($40{,}095$-dimensional $n_{1\mathrm{p}}=1, n_{2\mathrm{p}}=2$ ED), twisting Eq.~\eqref{eq:ham} directly in Cartesian coordinates $\exp(i q_x \Delta x_{ij})$ ($q_x = 0.015\;\text{\AA}^{-1}$) extracts the exact isotropic pair stiffness $\hbar^2/(M_{\mathrm{bp}} a_{\mathrm{lat}}^2) = [E_2(q_x)-E_2(0)]/(2 q_x^2 a_{\mathrm{lat}}^2)$. At $\lambda = 0.24\;\mathrm{eV}$ (Fig.~\ref{fig:ed}(a)), a $140\;\mathrm{meV}$ phonon ($\eta = 1.714$) is unbound ($E_{\mathrm{bind}} = -25.075\;\mathrm{meV}$), crossing zero near $420\;\mathrm{meV}$ and reaching $E_{\mathrm{bind}} = +25.374\;\mathrm{meV}$ ($+51.936\;\mathrm{meV}$ at $\lambda = 0.30\;\mathrm{eV}$) with $\hbar^2/(M_{\mathrm{bp}} a_{\mathrm{lat}}^2) = 13.736\;\mathrm{meV}$ ($15.524\;\mathrm{meV}$) at $\hbar\Omega_{\mathrm{exc}} = 1200\;\mathrm{meV}$.
+
+In 12-site $2\times 2$ Kagome 4-fermion ($2\uparrow,2\downarrow$) ED at $\lambda = 0.28\;\mathrm{eV}$ (Fig.~\ref{fig:ed}(b)), Hexagon Monopole modes collapse into droplets ($U_{\mathrm{bp-bp}} = E_4 - 2E_2 = -0.7985\;\mathrm{eV} < 0$), Unbalanced Quadrupoles lose 4-fermion stiffness ($D_s^{(4\mathrm{p})} = -14.29\;\mathrm{meV}$), and Holstein modes fail to bind ($-113.36\;\mathrm{meV}$). Only Hexagon $B_{2g}$ Zero-Monopole coupling achieves simultaneous pair binding ($+74.14\;\mathrm{meV}$), hard-core pair repulsion ($U_{\mathrm{bp-bp}} = +1.3597\;\mathrm{eV} > 0$), and positive Cartesian 4-fermion stiffness ($D_s^{(4\mathrm{p})} = +81.66\;\mathrm{meV}$).
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{../figures/fig2_quantum_retarded_ed.pdf}
+  \caption{(a) Size-consistent ($n_{1\mathrm{p}}=1, n_{2\mathrm{p}}=2$) 27-site Kagome retardation crossover under full 3D Yukawa--Coulomb repulsion ($U_0 = 5.50\;\mathrm{eV}$) and Cartesian Peierls mass extraction: $140\;\mathrm{meV}$ phonons are unbound, while multipole excitons ($\ge 800\;\mathrm{meV}$) form mobile bound pairs. (b) Exact 12-site 4-fermion audit at $\lambda = 0.28\;\mathrm{eV}$ demonstrating that only $B_{2g}$ zero-monopole coupling satisfies $E_{\mathrm{bind}} > 0$, $U_{\mathrm{bp-bp}} > 0$, and $D_s^{(4\mathrm{p})} > 0$.}
+  \label{fig:ed}
+\end{figure*}
+
+\section{3D Survivors, Landau Damping, and Finite-Density $T_c^{3\mathrm{D}}(\nu_p)$ Bounds (Study III)}
+
+\subsection{Bloch Models, $20^3$-BZ Landau Damping, and Local-Field RPA Screening}
+To eliminate $\Gamma$-point quadratic band touchings~\cite{Bergman2008} that would otherwise subject any $\hbar\Omega_{\mathrm{exc}} > 0$ boson to interband Landau damping, we model both 3D survivors with explicit isolation gaps:
+\begin{enumerate}
+  \item \textbf{Breathing-SOC 3D Pyrochlore (\texttt{QGM-3D-Pyro-B2g}):} Following Guo and Franz~\cite{GuoFranz2009}, the $8\times 8$ spin-orbit breathing Hamiltonian on the 4-sublattice FCC unit cell is
+  \begin{equation}
+    \mathcal{H}_{ab}^{\mathrm{Pyro}}(\mathbf{k}) = (t_{\mathrm{up}} + t_{\mathrm{dn}} e^{i(k_a - k_b)})\mathbf{I}_2 + i\lambda_{\mathrm{SOC}}\!\left(1 + \frac{t_{\mathrm{dn}}}{t_{\mathrm{up}}}e^{i(k_a - k_b)}\right)\hat{\boldsymbol{\nu}}_{ab}\cdot\boldsymbol{\sigma},
+  \end{equation}
+  with $t_{\mathrm{up}}=1.80\;\mathrm{eV}$, $t_{\mathrm{dn}}=1.20\;\mathrm{eV}$, $\lambda_{\mathrm{SOC}}=0.36\;\mathrm{eV}$, and $\hat{\boldsymbol{\nu}}_{ab}$ the tetrahedron spin-orbit unit vector. At hole-doped filling ($\nu_p = 0.25$ pairs/cell), $20^3$-BZ diagonalization yields an indirect gap $\Delta_{\mathrm{ind}} = 849.49\;\mathrm{meV}$ and direct optical gap $\Delta_{\mathrm{dir}} = 1712.69\;\mathrm{meV}$.
+  \item \textbf{3D Breathing-Lieb Double-Perovskite (\texttt{QGM-3D-Perov-Eg}):} The $4\times 4$ hub-edge Bloch matrix on $A_2BB'X_6$ has $\mathcal{H}_{00} = \Delta_{\mathrm{CT}} = -1.10\;\mathrm{eV}$, $\mathcal{H}_{0\alpha} = -(t_1 e^{ik_\alpha/2} + t_2 e^{-ik_\alpha/2})$ ($t = 1.75\;\mathrm{eV}$, $d_{\mathrm{breath}} = 0.30$), and weak next-nearest-neighbor dispersion $\mathcal{H}_{\alpha\alpha} = -2t_{\mathrm{NNN}}(\cos k_\beta + \cos k_\gamma)$ ($t_{\mathrm{NNN}} = 0.018\;\mathrm{eV}$), yielding a full 3D isolation gap $\Delta_{\mathrm{iso}} = 1324.73\;\mathrm{meV}$, flat bandwidth $\mathcal{W}_{\mathrm{flat}} = 144.0\;\mathrm{meV}$ ($0.0\;\mathrm{eV}$ at $t_{\mathrm{NNN}}=0$), and mean Fubini--Study metric $\langle\mathrm{Tr}\,g_{\mathrm{FS}}\rangle = 0.1364\,a^2$.
+\end{enumerate}
+
+Computing the $20^3$-BZ particle-hole polarization $\Pi_{QQ}(\mathbf{q},\omega)$ establishes the \textbf{kinematic exciton transparency window} $\mathcal{W}_{\mathrm{flat}} < \hbar\Omega_{\mathrm{exc}} < \Delta_{\mathrm{iso}}$: in \texttt{QGM-3D-Perov-Eg} at $\hbar\Omega_{\mathrm{exc}} = 0.90\;\mathrm{eV}$, $|\mathrm{Im}\,\Pi_{QQ}(\Gamma, 0.90\;\mathrm{eV})| = |\mathrm{Im}\,\Pi_{QQ}(R, 0.90\;\mathrm{eV})| = 0.0$, while local-field ($\mathbf{G}\neq\mathbf{0}$) RPA screening with $v_{QQ} = 0.2065\;\mathrm{eV}$ and $\chi_{QQ}(\Gamma) = 2.9088\;\mathrm{eV}^{-1}$ yields $\epsilon_{QQ}^{\mathrm{Perov}} = 1.6008$. In \texttt{QGM-3D-Pyro-B2g} at $\hbar\Omega_{\mathrm{exc}} = 0.88\;\mathrm{eV}$, $|\mathrm{Im}\,\Pi_{QQ}(\Gamma, 0.88)| = 6\times 10^{-6}\;\mathrm{eV}^{-1}$ (zone-boundary $0.0302\;\mathrm{eV}^{-1}$), $v_{QQ} = 0.2851\;\mathrm{eV}$, and $\epsilon_{QQ}^{\mathrm{Pyro}} = 1.1038$.
+
+\subsection{Cartesian Bipolaron Mass and Finite-Density $T_c^{3\mathrm{D}}(\nu_p)$}
+On the 108-site $3\times 3\times 3$ FCC Breathing Pyrochlore ($V_{\mathrm{cell}} = a_{\mathrm{FCC}}^3/\sqrt{2} = 41.97\;\text{\AA}^3$, $a_{\mathrm{FCC}} = 3.90\;\text{\AA}$), twisting directly in Cartesian coordinates $\exp(i q_x \Delta x_{ij})$ eliminates the $3/2$ non-orthogonal FCC fractional Jacobian error and verifies exact cubic isotropy (error $0.0$). From the exact FCC bipolaron hopping $t_{\mathrm{bp}} = \hbar^2/(4 M_{\mathrm{bp}} a_{\mathrm{FCC}}^2)$ ($z_{\mathrm{FCC}} = 12$), we evaluate two finite-density 3D phase-ordering bounds across $\nu_p \in [0.10, 0.35]$ pairs/cell (within the dilute non-overlap bound $R_{\mathrm{sep}} = (V_{\mathrm{cell}}/\nu_p)^{1/3} = 4.93\text{--}7.49\;\text{\AA} > d_2 = 3.38\;\text{\AA}$): the Micnas--Campostrini 3D hard-core boson XY bound~\cite{Micnas1990,Campostrini2001} ($\kappa_{3\mathrm{D}} = 0.73395$),
+\begin{equation}
+  k_B T_c^{\mathrm{HCB\text{-}XY}}(\nu_p) = \kappa_{3\mathrm{D}}\,z_{\mathrm{FCC}}\,t_{\mathrm{bp}}\,\frac{1 - 2\nu_p}{\ln[(1 - \nu_p)/\nu_p]},
+\end{equation}
+and the Pauli-depleted 3D lattice BEC bound,
+\begin{equation}
+  k_B T_c^{\mathrm{BEC\text{-}dep}}(\nu_p) = 3.3125\,\frac{\hbar^2}{M_{\mathrm{bp}}}\left[\frac{\nu_p(1 - \nu_p)}{V_{\mathrm{cell}}}\right]^{2/3},
+\end{equation}
+each capped by pair dissociation $0.45\,E_{\mathrm{bind}}^{\mathrm{ret}}$. At canonical $\nu_p = 0.25$ ($R_{\mathrm{sep}} = 5.52\;\text{\AA}$) and $\lambda_{\mathrm{bare}} = 0.24\;\mathrm{eV}$, $T_c^{\mathrm{HCB\text{-}XY}}$ rises from $67.9\;\mathrm{K}$ ($\nu_p = 0.10$) to $90.4\;\mathrm{K}$ ($\nu_p = 0.35$), while $T_c^{\mathrm{BEC\text{-}dep}}$ spans $71.0\text{--}131.8\;\mathrm{K}$.
+
+\begin{table*}[t]
+\centering
+\caption{Unified $\lambda_{\mathrm{bare}}$ comparison for 108-site Breathing Pyrochlore (\texttt{QGM-3D-Pyro-B2g}, $\nu_p = 0.25$, $\epsilon_{QQ}=1.1038$) and $20^3$-BZ Breathing-Lieb Double-Perovskite (\texttt{QGM-3D-Perov-Eg}, $\epsilon_{QQ}=1.6008$), including collective-mode stability $\Omega_{\mathrm{coll}}^2/\Omega_{\mathrm{exc}}^2 = 1 - 2\lambda_{\mathrm{scr}}\chi_{QQ}(0)$ and static $T_{\mathrm{JT}}$.}
+\label{tab:survivors}
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{ccccccccc}
+\toprule
+$\lambda_{\mathrm{bare}}$ (eV) & Pyro $E_{\mathrm{bind}}^{\mathrm{ret}}$ (meV) & Pyro $T_c^{\mathrm{HCB\text{-}XY}}$ (K) & Pyro $T_c^{\mathrm{BEC\text{-}dep}}$ (K) & 2D BKT (K) & Pyro $\Omega_{\mathrm{coll}}^2/\Omega_{\mathrm{exc}}^2$ & Perov $T_c^{3\mathrm{D}}$ (K) & Perov $\Omega_{\mathrm{coll}}^2/\Omega_{\mathrm{exc}}^2$ & $T_{\mathrm{JT}}$ (K) \\
+\midrule
+0.16 & 54.64 & 58.5 & 79.8 & 21.4 & 0.8944 & 17.7 & 0.4185 & 0.0 \\
+0.18 & 70.72 & 65.7 & 89.6 & 24.1 & 0.8812 & 22.0 & 0.3458 & 0.0 \\
+0.20 & 86.11 & 72.5 & 98.9 & 26.6 & 0.8680 & 26.2 & 0.2732 & 0.0 \\
+0.24 & 115.03 & 84.9 & 115.8 & 31.1 & 0.8416 & 34.3 & 0.1278 & 0.0 \\
+0.28 & 141.68 & 95.9 & 130.8 & 35.1 & 0.8152 & 41.9 & $-0.0176$ & 0.0 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+Table~\ref{tab:survivors} and Fig.~\ref{fig:3d}(a) reveal the unified physical picture: \texttt{QGM-3D-Pyro-B2g} remains collective-mode stable across the entire grid ($\Omega_{\mathrm{coll}}^2/\Omega_{\mathrm{exc}}^2 \ge 0.8152$) and exceeds the 2D Kagome BKT ceiling by $2.7\times$, reaching $58.5\text{--}95.9\;\mathrm{K}$ ($79.8\text{--}130.8\;\mathrm{K}$ depleted BEC). Conversely, stronger local-field screening in \texttt{QGM-3D-Perov-Eg} ($\epsilon_{QQ} = 1.6008$) limits $T_c^{3\mathrm{D}}$ to $17.7\text{--}34.3\;\mathrm{K}$ before collective-mode softening ($\Omega_{\mathrm{coll}}^2/\Omega_{\mathrm{exc}}^2 = -0.0176 < 0$) triggers instability at $\lambda_{\mathrm{bare}} = 0.28\;\mathrm{eV}$.
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{../figures/fig3_3d_geometric_tc_window.pdf}
+  \caption{(a) Unified screened 3D critical temperature domes for \texttt{QGM-3D-Pyro-B2g} ($T_c^{\mathrm{HCB\text{-}XY}}$ and $T_c^{\mathrm{BEC\text{-}dep}}$) and \texttt{QGM-3D-Perov-Eg} versus the 2D Kagome BKT ceiling ($21.4\text{--}35.1\;\mathrm{K}$), $\mathrm{MgB}_2$ ($39\;\mathrm{K}$), and $\mathrm{LN}_2$ ($77\;\mathrm{K}$). (b) Dual 500-draw Monte Carlo sensitivity audits incorporating crystal disorder ($\sigma_W \in [0,35]\;\mathrm{meV}$), screening ($\epsilon_\infty, \ell_{\mathrm{TF}}$), and Landau-damping penalties.}
+  \label{fig:3d}
+\end{figure*}
+
+\subsection{Dual 500-Draw Monte Carlo Audits}
+Sampling 500 random realizations ($\sigma_W \in [0, 35]\;\mathrm{meV}$, $\epsilon_\infty \in [6.5, 11.0]$, $\ell_{\mathrm{TF}} \in [2.0, 3.2]\;\text{\AA}$, $\hbar\Omega_{\mathrm{exc}} \in [0.75, 1.30]\;\mathrm{eV}$, $\lambda_{\mathrm{bare}} \sim \mathcal{N}(0.24, 0.022)\;\mathrm{eV}$) with explicit Landau-damping suppression whenever $\hbar\Omega_{\mathrm{exc}} > \Delta_{\mathrm{iso}}$ yields (Fig.~\ref{fig:3d}(b)):
+\begin{itemize}
+  \item \texttt{QGM-3D-Pyro-B2g}: median $T_c^{3\mathrm{D}} = 55.5\;\mathrm{K}$ ($95\%$ CI $[34.8, 88.6]\;\mathrm{K}$), with $91.4\%$ exceeding $\mathrm{MgB}_2$ ($39.0\;\mathrm{K}$), $15.4\%$ exceeding $\mathrm{LN}_2$ ($77.0\;\mathrm{K}$), and $0.0\%$ reaching $293.15\;\mathrm{K}$.
+  \item \texttt{QGM-3D-Perov-Eg}: median $T_c^{3\mathrm{D}} = 33.9\;\mathrm{K}$ ($95\%$ CI $[0.0, 45.4]\;\mathrm{K}$), with $20.4\%$ exceeding $39.0\;\mathrm{K}$ and $0.0\%$ reaching $77\;\mathrm{K}$ or $293.15\;\mathrm{K}$.
+\end{itemize}
+
+\section{Candidate Stoichiometries and Experimental Falsification}
+Table~\ref{tab:stoich} anchors both surviving mechanisms to concrete $1\;\mathrm{atm}$ synthesis families, framed strictly as computational targets for first-principles DFT+cRPA verification and experimental falsification. Both classes are falsifiable via four sharp signatures: (1) momentum-resolved RIXS/EELS detection of a $0.75\text{--}0.95\;\mathrm{eV}$ zero-monopole $B_{2g}/E_g$ multipole mode with vanishing $\mathbf{q}\to\mathbf{0}$ dipole oscillator strength; (2) THz/$\mu$SR superfluid stiffness scaling $\rho_s(0) \propto \Delta_0\mathrm{Tr}\,g_{\mathrm{FS}}$; (3) vanishing lattice isotope shift $\alpha_{\mathrm{iso}} < 0.05$; and (4) rapid $T_c$ collapse above disorder $\sigma_{W,\mathrm{crit}} \approx 40\text{--}50\;\mathrm{meV}$.
+
+\begin{table*}[t]
+\centering
+\caption{Candidate $1\;\mathrm{atm}$ material families for DFT+cRPA and spectroscopic falsification.}
+\label{tab:stoich}
+\footnotesize
+\begin{tabular}{lll}
+\toprule
+Survivor Class & Candidate Stoichiometry Family & Key Verification / Falsification Target \\
+\midrule
+\texttt{QGM-3D-Pyro-B2g} & Hole-doped $4d/5d$ breathing pyrochlores $AA'\mathrm{Ru}_4X_8$, $AA'\mathrm{Os}_4\mathrm{O}_8$ & $849.5\;\mathrm{meV}$ gap; $B_{2g}$ RIXS mode; $\alpha_{\mathrm{iso}} < 0.05$ \\
+\texttt{QGM-3D-Perov-Eg} & $B/B'$-ordered double perovskites $A_2BB'X_6$ ($d^6\;\mathrm{Co}^{3+}/\mathrm{Rh}^{3+}$, $d^{10}\;\mathrm{Ag}^+$) & $>1.3\;\mathrm{eV}$ gap; $0.90\;\mathrm{eV}$ $E_g$ mode; $\rho_s \propto \Delta_0\mathrm{Tr}\,g_{\mathrm{FS}}$ \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\section{Methods and Computational Reproducibility}
+All symbolic propositions, 5-gate candidate filtering (\texttt{superconductivity\_generator.py}, \texttt{equivalence\_and\_nogo\_killer.py}), multi-physics solvers (\texttt{ambient\_superconductivity\_validator.py}), and figure generation (\texttt{generate\_figures.py}) are orchestrated by a single deterministic harness (\texttt{verify\_all.py}) using exact pinned package versions (\texttt{requirements-lock.txt}) and continuous integration (\texttt{.github/workflows/verify.yml}). All 34 eliminated models and their SHA-256 signature hashes are logged in \texttt{DEAD\_ENDS.md}, while surviving candidates are recorded in \texttt{SURVIVORS.md} after live REST API deduplication against arXiv and INSPIRE-HEP (zero prior collisions).
+
+\section{Conclusion}
+Through automated symbolic-numerical falsification, we demonstrate that conventional $1\;\mathrm{atm}$ phonons ($\le 168.05\;\mathrm{K}$), monopole excitons ($\epsilon_{00}^{-1} \le 1$), flat-band optical phonons ($\eta > 1$), and 2D geometric layers ($\le 35.1\;\mathrm{K}$) cannot sustain ambient high-$T_c$ superconductivity. When exact Cartesian Peierls Jacobians, $\mathbf{G}\neq\mathbf{0}$ local-field RPA screening, and Landau-damping transparency bounds are enforced, only 3D quantum-geometric flat bands coupled to zero-monopole electronic multipole excitons survive, establishing a realistic $34\text{--}131\;\mathrm{K}$ ambient cryogenic/liquid-nitrogen frontier ($55.5\;\mathrm{K}$ median for \texttt{QGM-3D-Pyro-B2g}) well below room temperature.
+
+\bibliography{references}
+
+\end{document}

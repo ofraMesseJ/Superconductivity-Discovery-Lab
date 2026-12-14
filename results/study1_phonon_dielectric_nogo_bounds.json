@@ -1,0 +1,748 @@
+{
+  "study": "Study I: Empirical 42-Material Benchmark & Dielectric Kramers-Kronig Bounds",
+  "total_materials": 42,
+  "ambient_materials_count": 36,
+  "high_pressure_materials_count": 6,
+  "ambient_phonon_tc_ceiling_K": 168.05,
+  "ambient_record_material": "HgBa2Ca2Cu3O8+d",
+  "ambient_record_Tc_K": 133.0,
+  "ambient_phonon_record_material": "MgB2",
+  "ambient_phonon_record_Tc_K": 39.0,
+  "ambient_exceeding_168K_count": 0,
+  "covalent_ceiling_curve": [
+    {
+      "omega_meV": 10.0,
+      "Tc_ceiling_K": 16.8
+    },
+    {
+      "omega_meV": 15.0,
+      "Tc_ceiling_K": 25.21
+    },
+    {
+      "omega_meV": 20.0,
+      "Tc_ceiling_K": 33.61
+    },
+    {
+      "omega_meV": 25.0,
+      "Tc_ceiling_K": 42.01
+    },
+    {
+      "omega_meV": 30.0,
+      "Tc_ceiling_K": 50.41
+    },
+    {
+      "omega_meV": 35.0,
+      "Tc_ceiling_K": 58.82
+    },
+    {
+      "omega_meV": 40.0,
+      "Tc_ceiling_K": 67.22
+    },
+    {
+      "omega_meV": 45.0,
+      "Tc_ceiling_K": 75.62
+    },
+    {
+      "omega_meV": 50.0,
+      "Tc_ceiling_K": 84.02
+    },
+    {
+      "omega_meV": 55.0,
+      "Tc_ceiling_K": 92.43
+    },
+    {
+      "omega_meV": 60.0,
+      "Tc_ceiling_K": 100.83
+    },
+    {
+      "omega_meV": 65.0,
+      "Tc_ceiling_K": 109.23
+    },
+    {
+      "omega_meV": 70.0,
+      "Tc_ceiling_K": 117.63
+    },
+    {
+      "omega_meV": 75.0,
+      "Tc_ceiling_K": 126.04
+    },
+    {
+      "omega_meV": 80.0,
+      "Tc_ceiling_K": 134.44
+    },
+    {
+      "omega_meV": 85.0,
+      "Tc_ceiling_K": 142.84
+    },
+    {
+      "omega_meV": 90.0,
+      "Tc_ceiling_K": 151.24
+    },
+    {
+      "omega_meV": 95.0,
+      "Tc_ceiling_K": 159.65
+    },
+    {
+      "omega_meV": 100.0,
+      "Tc_ceiling_K": 168.05
+    },
+    {
+      "omega_meV": 105.0,
+      "Tc_ceiling_K": 176.45
+    },
+    {
+      "omega_meV": 110.0,
+      "Tc_ceiling_K": 184.85
+    },
+    {
+      "omega_meV": 115.0,
+      "Tc_ceiling_K": 193.25
+    },
+    {
+      "omega_meV": 120.0,
+      "Tc_ceiling_K": 201.66
+    },
+    {
+      "omega_meV": 125.0,
+      "Tc_ceiling_K": 210.06
+    },
+    {
+      "omega_meV": 130.0,
+      "Tc_ceiling_K": 218.46
+    },
+    {
+      "omega_meV": 135.0,
+      "Tc_ceiling_K": 226.86
+    },
+    {
+      "omega_meV": 140.0,
+      "Tc_ceiling_K": 235.27
+    },
+    {
+      "omega_meV": 145.0,
+      "Tc_ceiling_K": 243.67
+    },
+    {
+      "omega_meV": 150.0,
+      "Tc_ceiling_K": 252.07
+    },
+    {
+      "omega_meV": 155.0,
+      "Tc_ceiling_K": 260.47
+    },
+    {
+      "omega_meV": 160.0,
+      "Tc_ceiling_K": 268.88
+    },
+    {
+      "omega_meV": 165.0,
+      "Tc_ceiling_K": 277.28
+    }
+  ],
+  "kramers_kronig_umklapp_map": [
+    {
+      "omega_exc_meV": 300.0,
+      "g_Q_eV": 0.25,
+      "eps00_inv_monopole": 0.8646,
+      "V_eff_monopole_eV": 0.08385,
+      "V_eff_quadrupole_eV": -0.31968
+    },
+    {
+      "omega_exc_meV": 300.0,
+      "g_Q_eV": 0.38,
+      "eps00_inv_monopole": 0.6871,
+      "V_eff_monopole_eV": 0.06664,
+      "V_eff_quadrupole_eV": -0.86568
+    },
+    {
+      "omega_exc_meV": 300.0,
+      "g_Q_eV": 0.52,
+      "eps00_inv_monopole": 0.4141,
+      "V_eff_monopole_eV": 0.04016,
+      "V_eff_quadrupole_eV": -1.70568
+    },
+    {
+      "omega_exc_meV": 300.0,
+      "g_Q_eV": 0.6,
+      "eps00_inv_monopole": 0.22,
+      "V_eff_monopole_eV": 0.02134,
+      "V_eff_quadrupole_eV": -2.30302
+    },
+    {
+      "omega_exc_meV": 600.0,
+      "g_Q_eV": 0.25,
+      "eps00_inv_monopole": 0.9323,
+      "V_eff_monopole_eV": 0.09042,
+      "V_eff_quadrupole_eV": -0.11135
+    },
+    {
+      "omega_exc_meV": 600.0,
+      "g_Q_eV": 0.38,
+      "eps00_inv_monopole": 0.8436,
+      "V_eff_monopole_eV": 0.08181,
+      "V_eff_quadrupole_eV": -0.38435
+    },
+    {
+      "omega_exc_meV": 600.0,
+      "g_Q_eV": 0.52,
+      "eps00_inv_monopole": 0.7071,
+      "V_eff_monopole_eV": 0.06857,
+      "V_eff_quadrupole_eV": -0.80435
+    },
+    {
+      "omega_exc_meV": 600.0,
+      "g_Q_eV": 0.6,
+      "eps00_inv_monopole": 0.61,
+      "V_eff_monopole_eV": 0.05916,
+      "V_eff_quadrupole_eV": -1.10302
+    },
+    {
+      "omega_exc_meV": 900.0,
+      "g_Q_eV": 0.25,
+      "eps00_inv_monopole": 0.9549,
+      "V_eff_monopole_eV": 0.09261,
+      "V_eff_quadrupole_eV": -0.04191
+    },
+    {
+      "omega_exc_meV": 900.0,
+      "g_Q_eV": 0.38,
+      "eps00_inv_monopole": 0.8957,
+      "V_eff_monopole_eV": 0.08687,
+      "V_eff_quadrupole_eV": -0.22391
+    },
+    {
+      "omega_exc_meV": 900.0,
+      "g_Q_eV": 0.52,
+      "eps00_inv_monopole": 0.8047,
+      "V_eff_monopole_eV": 0.07804,
+      "V_eff_quadrupole_eV": -0.50391
+    },
+    {
+      "omega_exc_meV": 900.0,
+      "g_Q_eV": 0.6,
+      "eps00_inv_monopole": 0.74,
+      "V_eff_monopole_eV": 0.07177,
+      "V_eff_quadrupole_eV": -0.70302
+    },
+    {
+      "omega_exc_meV": 1150.0,
+      "g_Q_eV": 0.25,
+      "eps00_inv_monopole": 0.9647,
+      "V_eff_monopole_eV": 0.09356,
+      "V_eff_quadrupole_eV": -0.01171
+    },
+    {
+      "omega_exc_meV": 1150.0,
+      "g_Q_eV": 0.38,
+      "eps00_inv_monopole": 0.9184,
+      "V_eff_monopole_eV": 0.08907,
+      "V_eff_quadrupole_eV": -0.15415
+    },
+    {
+      "omega_exc_meV": 1150.0,
+      "g_Q_eV": 0.52,
+      "eps00_inv_monopole": 0.8472,
+      "V_eff_monopole_eV": 0.08216,
+      "V_eff_quadrupole_eV": -0.37328
+    },
+    {
+      "omega_exc_meV": 1150.0,
+      "g_Q_eV": 0.6,
+      "eps00_inv_monopole": 0.7965,
+      "V_eff_monopole_eV": 0.07725,
+      "V_eff_quadrupole_eV": -0.5291
+    },
+    {
+      "omega_exc_meV": 1400.0,
+      "g_Q_eV": 0.25,
+      "eps00_inv_monopole": 0.971,
+      "V_eff_monopole_eV": 0.09417,
+      "V_eff_quadrupole_eV": 0.0077
+    },
+    {
+      "omega_exc_meV": 1400.0,
+      "g_Q_eV": 0.38,
+      "eps00_inv_monopole": 0.933,
+      "V_eff_monopole_eV": 0.09048,
+      "V_eff_quadrupole_eV": -0.1093
+    },
+    {
+      "omega_exc_meV": 1400.0,
+      "g_Q_eV": 0.52,
+      "eps00_inv_monopole": 0.8745,
+      "V_eff_monopole_eV": 0.08481,
+      "V_eff_quadrupole_eV": -0.2893
+    },
+    {
+      "omega_exc_meV": 1400.0,
+      "g_Q_eV": 0.6,
+      "eps00_inv_monopole": 0.8329,
+      "V_eff_monopole_eV": 0.08077,
+      "V_eff_quadrupole_eV": -0.4173
+    }
+  ],
+  "materials": [
+    {
+      "name": "Al",
+      "family": "Elemental BCS",
+      "dimension": "3D",
+      "pressure_GPa": 0.0001,
+      "omega_boson_meV": 36.9,
+      "lambda_eff": 0.43,
+      "Tc_exp_K": 1.18,
+      "E_F_eV": 11.7,
+      "reference_doi": "10.1103/PhysRev.108.1175"
+    },
+    {
+      "name": "In",
+      "family": "Elemental BCS",
+      "dimension": "3D",
+      "pressure_GPa": 0.0001,
+      "omega_boson_meV": 9.4,
+      "lambda_eff": 0.81,
+      "Tc_exp_K": 3.41,
+      "E_F_eV": 8.63,
+      "reference_doi": "10.1103/PhysRevB.12.905"
+    },
+    {
+      "name": "Sn",
+      "family": "Elemental BCS",
+      "dimension": "3D",
+      "pressure_GPa": 0.0001,
+      "omega_boson_meV": 17.2,
+      "lambda_eff": 0.72,
+      "Tc_exp_K": 3.72,
+      "E_F_eV": 10.2,
+      "reference_doi": "10.1103/PhysRevB.12.905"
+    },
+    {
+      "name": "Pb",
+      "family": "Elemental BCS",
+      "dimension": "3D",
+      "pressure_GPa": 0.0001,
+      "omega_boson_meV": 8.2,
+      "lambda_eff": 1.55,
+      "Tc_exp_K": 7.19,
+      "E_F_eV": 9.47,
+      "reference_doi": "10.1103/PhysRevB.12.905"
+    },
+    {
+      "name": "V",
+      "family": "Elemental BCS",
+      "dimension": "3D",
+      "pressure_GPa": 0.0001,
+      "omega_boson_meV": 32.7,
+      "lambda_eff": 0.82,
+      "Tc_exp_K": 5.4,
+      "E_F_eV": 6.4,
+      "reference_doi": "10.1103/PhysRevB.12.905"
+    },
+    {
+      "name": "Nb",
+      "family": "Elemental BCS",
+      "dimension": "3D",
+      "pressure_GPa": 0.0001,
+      "omega_boson_meV": 23.7,
+      "lambda_eff": 1.04,
+      "Tc_exp_K": 9.25,
+      "E_F_eV": 5.32,
+      "reference_doi": "10.1103/PhysRevB.12.905"
+    },
+    {
+      "name": "NbN",
+      "family": "Nitride BCS",
+      "dimension": "3D",
+      "pressure_GPa": 0.0001,
+      "omega_boson_meV": 27.5,
+      "lambda_eff": 1.12,
+      "Tc_exp_K": 16.2,
+      "E_F_eV": 3.8,
+      "reference_doi": "10.1103/PhysRevB.12.905"
+    },
+    {
+      "name": "V3Si",
+      "family": "A15 BCS",
+      "dimension": "3D",
+      "pressure_GPa": 0.0001,
+      "omega_boson_meV": 26.8,
+      "lambda_eff": 1.29,
+      "Tc_exp_K": 17.1,
+      "E_F_eV": 2.9,
+      "reference_doi": "10.1103/PhysRevB.12.905"
+    },
+    {
+      "name": "Nb3Sn",
+      "family": "A15 BCS",
+      "dimension": "3D",
+      "pressure_GPa": 0.0001,
+      "omega_boson_meV": 24.1,
+      "lambda_eff": 1.44,
+      "Tc_exp_K": 18.3,
+      "E_F_eV": 2.6,
+      "reference_doi": "10.1103/PhysRevB.12.905"
+    },
+    {
+      "name": "Nb3Ge",
+      "family": "A15 BCS",
+      "dimension": "3D",
+      "pressure_GPa": 0.0001,
+      "omega_boson_meV": 25.0,
+      "lambda_eff": 1.68,
+      "Tc_exp_K": 23.2,
+      "E_F_eV": 2.4,
+      "reference_doi": "10.1063/1.1654911"
+    },
+    {
+      "name": "MgB2",
+      "family": "Covalent Phonon",
+      "dimension": "3D",
+      "pressure_GPa": 0.0001,
+      "omega_boson_meV": 67.2,
+      "lambda_eff": 0.87,
+      "Tc_exp_K": 39.0,
+      "E_F_eV": 0.85,
+      "reference_doi": "10.1038/35065039"
+    },
+    {
+      "name": "B-diamond",
+      "family": "Covalent Phonon",
+      "dimension": "3D",
+      "pressure_GPa": 0.0001,
+      "omega_boson_meV": 118.0,
+      "lambda_eff": 0.48,
+      "Tc_exp_K": 11.4,
+      "E_F_eV": 0.45,
+      "reference_doi": "10.1038/nature02449"
+    },
+    {
+      "name": "SiC:B",
+      "family": "Covalent Phonon",
+      "dimension": "3D",
+      "pressure_GPa": 0.0001,
+      "omega_boson_meV": 92.0,
+      "lambda_eff": 0.36,
+      "Tc_exp_K": 1.5,
+      "E_F_eV": 0.35,
+      "reference_doi": "10.1103/PhysRevLett.98.177001"
+    },
+    {
+      "name": "CaC6",
+      "family": "Covalent Phonon",
+      "dimension": "3D",
+      "pressure_GPa": 0.0001,
+      "omega_boson_meV": 38.5,
+      "lambda_eff": 0.83,
+      "Tc_exp_K": 11.5,
+      "E_F_eV": 1.1,
+      "reference_doi": "10.1038/nphys149"
+    },
+    {
+      "name": "K3C60",
+      "family": "Fulleride",
+      "dimension": "3D",
+      "pressure_GPa": 0.0001,
+      "omega_boson_meV": 72.0,
+      "lambda_eff": 0.78,
+      "Tc_exp_K": 19.3,
+      "E_F_eV": 0.25,
+      "reference_doi": "10.1038/350600a0"
+    },
+    {
+      "name": "Rb3C60",
+      "family": "Fulleride",
+      "dimension": "3D",
+      "pressure_GPa": 0.0001,
+      "omega_boson_meV": 70.0,
+      "lambda_eff": 0.89,
+      "Tc_exp_K": 29.4,
+      "E_F_eV": 0.22,
+      "reference_doi": "10.1103/PhysRevLett.66.2830"
+    },
+    {
+      "name": "Cs3C60-A15",
+      "family": "Fulleride",
+      "dimension": "3D",
+      "pressure_GPa": 0.7,
+      "omega_boson_meV": 68.0,
+      "lambda_eff": 1.02,
+      "Tc_exp_K": 38.0,
+      "E_F_eV": 0.18,
+      "reference_doi": "10.1038/nmat2179"
+    },
+    {
+      "name": "Ba0.6K0.4BiO3",
+      "family": "Bismuthate Oxide",
+      "dimension": "3D",
+      "pressure_GPa": 0.0001,
+      "omega_boson_meV": 56.0,
+      "lambda_eff": 1.05,
+      "Tc_exp_K": 30.5,
+      "E_F_eV": 0.9,
+      "reference_doi": "10.1038/332814a0"
+    },
+    {
+      "name": "LiTi2O4",
+      "family": "Spinel Oxide",
+      "dimension": "3D",
+      "pressure_GPa": 0.0001,
+      "omega_boson_meV": 42.0,
+      "lambda_eff": 0.78,
+      "Tc_exp_K": 13.7,
+      "E_F_eV": 0.75,
+      "reference_doi": "10.1016/0025-5408(73)90020-2"
+    },
+    {
+      "name": "YNi2B2C",
+      "family": "Borocarbide",
+      "dimension": "3D",
+      "pressure_GPa": 0.0001,
+      "omega_boson_meV": 48.0,
+      "lambda_eff": 0.81,
+      "Tc_exp_K": 15.6,
+      "E_F_eV": 1.4,
+      "reference_doi": "10.1038/367146a0"
+    },
+    {
+      "name": "MATBG",
+      "family": "2D Moire Flat-Band",
+      "dimension": "2D",
+      "pressure_GPa": 0.0001,
+      "omega_boson_meV": 16.0,
+      "lambda_eff": 0.42,
+      "Tc_exp_K": 1.7,
+      "E_F_eV": 0.004,
+      "reference_doi": "10.1038/nature26160"
+    },
+    {
+      "name": "MATTG",
+      "family": "2D Moire Flat-Band",
+      "dimension": "2D",
+      "pressure_GPa": 0.0001,
+      "omega_boson_meV": 18.0,
+      "lambda_eff": 0.48,
+      "Tc_exp_K": 2.9,
+      "E_F_eV": 0.006,
+      "reference_doi": "10.1038/s41586-021-03192-0"
+    },
+    {
+      "name": "tWSe2",
+      "family": "2D Moire Flat-Band",
+      "dimension": "2D",
+      "pressure_GPa": 0.0001,
+      "omega_boson_meV": 12.0,
+      "lambda_eff": 0.35,
+      "Tc_exp_K": 0.42,
+      "E_F_eV": 0.003,
+      "reference_doi": "10.1038/s41586-024-08116-2"
+    },
+    {
+      "name": "CsV3Sb5",
+      "family": "Kagome Metal",
+      "dimension": "2D",
+      "pressure_GPa": 0.0001,
+      "omega_boson_meV": 26.0,
+      "lambda_eff": 0.56,
+      "Tc_exp_K": 2.5,
+      "E_F_eV": 0.45,
+      "reference_doi": "10.1103/PhysRevLett.125.247002"
+    },
+    {
+      "name": "KV3Sb5",
+      "family": "Kagome Metal",
+      "dimension": "2D",
+      "pressure_GPa": 0.0001,
+      "omega_boson_meV": 25.0,
+      "lambda_eff": 0.49,
+      "Tc_exp_K": 0.93,
+      "E_F_eV": 0.42,
+      "reference_doi": "10.1103/PhysRevMaterials.5.034801"
+    },
+    {
+      "name": "LaRu3Si2",
+      "family": "Kagome Metal",
+      "dimension": "3D",
+      "pressure_GPa": 0.0001,
+      "omega_boson_meV": 29.0,
+      "lambda_eff": 0.72,
+      "Tc_exp_K": 7.8,
+      "E_F_eV": 0.55,
+      "reference_doi": "10.1016/0025-5408(80)90106-3"
+    },
+    {
+      "name": "CeRu2",
+      "family": "Laves Pyrochlore",
+      "dimension": "3D",
+      "pressure_GPa": 0.0001,
+      "omega_boson_meV": 24.0,
+      "lambda_eff": 0.68,
+      "Tc_exp_K": 6.2,
+      "E_F_eV": 0.65,
+      "reference_doi": "10.1103/PhysRev.111.1243"
+    },
+    {
+      "name": "FeSe/STO-1UC",
+      "family": "2D Interface",
+      "dimension": "2D",
+      "pressure_GPa": 0.0001,
+      "omega_boson_meV": 92.0,
+      "lambda_eff": 0.88,
+      "Tc_exp_K": 65.0,
+      "E_F_eV": 0.055,
+      "reference_doi": "10.1088/0256-307X/29/3/037402"
+    },
+    {
+      "name": "La1.85Sr0.15CuO4",
+      "family": "Cuprate",
+      "dimension": "2D",
+      "pressure_GPa": 0.0001,
+      "omega_boson_meV": 120.0,
+      "lambda_eff": 1.15,
+      "Tc_exp_K": 38.0,
+      "E_F_eV": 0.28,
+      "reference_doi": "10.1007/BF01303701"
+    },
+    {
+      "name": "YBa2Cu3O7",
+      "family": "Cuprate",
+      "dimension": "2D",
+      "pressure_GPa": 0.0001,
+      "omega_boson_meV": 140.0,
+      "lambda_eff": 1.45,
+      "Tc_exp_K": 93.0,
+      "E_F_eV": 0.35,
+      "reference_doi": "10.1103/PhysRevLett.58.908"
+    },
+    {
+      "name": "Bi2Sr2Ca2Cu3O10",
+      "family": "Cuprate",
+      "dimension": "2D",
+      "pressure_GPa": 0.0001,
+      "omega_boson_meV": 150.0,
+      "lambda_eff": 1.62,
+      "Tc_exp_K": 110.0,
+      "E_F_eV": 0.38,
+      "reference_doi": "10.1143/JJAP.27.L209"
+    },
+    {
+      "name": "Tl2Ba2Ca2Cu3O10",
+      "family": "Cuprate",
+      "dimension": "2D",
+      "pressure_GPa": 0.0001,
+      "omega_boson_meV": 155.0,
+      "lambda_eff": 1.74,
+      "Tc_exp_K": 125.0,
+      "E_F_eV": 0.4,
+      "reference_doi": "10.1038/332138a0"
+    },
+    {
+      "name": "HgBa2Ca2Cu3O8+d",
+      "family": "Cuprate",
+      "dimension": "2D",
+      "pressure_GPa": 0.0001,
+      "omega_boson_meV": 160.0,
+      "lambda_eff": 1.85,
+      "Tc_exp_K": 133.0,
+      "E_F_eV": 0.42,
+      "reference_doi": "10.1038/363056a0"
+    },
+    {
+      "name": "SmFeAsO0.85F0.15",
+      "family": "Iron Pnictide",
+      "dimension": "2D",
+      "pressure_GPa": 0.0001,
+      "omega_boson_meV": 75.0,
+      "lambda_eff": 1.18,
+      "Tc_exp_K": 55.0,
+      "E_F_eV": 0.16,
+      "reference_doi": "10.1088/0256-307X/25/6/080"
+    },
+    {
+      "name": "Ba0.6K0.4Fe2As2",
+      "family": "Iron Pnictide",
+      "dimension": "2D",
+      "pressure_GPa": 0.0001,
+      "omega_boson_meV": 65.0,
+      "lambda_eff": 1.04,
+      "Tc_exp_K": 38.0,
+      "E_F_eV": 0.14,
+      "reference_doi": "10.1103/PhysRevLett.101.107006"
+    },
+    {
+      "name": "CaKFe4As4",
+      "family": "Iron Pnictide",
+      "dimension": "2D",
+      "pressure_GPa": 0.0001,
+      "omega_boson_meV": 62.0,
+      "lambda_eff": 0.98,
+      "Tc_exp_K": 35.0,
+      "E_F_eV": 0.13,
+      "reference_doi": "10.1021/jacs.6b02657"
+    },
+    {
+      "name": "H3S",
+      "family": "High-P Hydride",
+      "dimension": "3D",
+      "pressure_GPa": 155.0,
+      "omega_boson_meV": 112.0,
+      "lambda_eff": 2.19,
+      "Tc_exp_K": 203.0,
+      "E_F_eV": 1.8,
+      "reference_doi": "10.1038/nature14964"
+    },
+    {
+      "name": "LaH10",
+      "family": "High-P Hydride",
+      "dimension": "3D",
+      "pressure_GPa": 170.0,
+      "omega_boson_meV": 124.0,
+      "lambda_eff": 2.68,
+      "Tc_exp_K": 250.0,
+      "E_F_eV": 1.65,
+      "reference_doi": "10.1038/s41586-019-1201-8"
+    },
+    {
+      "name": "YH9",
+      "family": "High-P Hydride",
+      "dimension": "3D",
+      "pressure_GPa": 185.0,
+      "omega_boson_meV": 118.0,
+      "lambda_eff": 2.55,
+      "Tc_exp_K": 243.0,
+      "E_F_eV": 1.55,
+      "reference_doi": "10.1103/PhysRevLett.126.117003"
+    },
+    {
+      "name": "CaH6",
+      "family": "High-P Hydride",
+      "dimension": "3D",
+      "pressure_GPa": 172.0,
+      "omega_boson_meV": 115.0,
+      "lambda_eff": 2.34,
+      "Tc_exp_K": 215.0,
+      "E_F_eV": 1.5,
+      "reference_doi": "10.1103/PhysRevLett.128.167001"
+    },
+    {
+      "name": "CeH9",
+      "family": "High-P Hydride",
+      "dimension": "3D",
+      "pressure_GPa": 100.0,
+      "omega_boson_meV": 95.0,
+      "lambda_eff": 1.48,
+      "Tc_exp_K": 100.0,
+      "E_F_eV": 1.25,
+      "reference_doi": "10.1038/s41467-021-22777-x"
+    },
+    {
+      "name": "La3Ni2O7",
+      "family": "High-P Nickelate",
+      "dimension": "2D",
+      "pressure_GPa": 18.0,
+      "omega_boson_meV": 130.0,
+      "lambda_eff": 1.38,
+      "Tc_exp_K": 80.0,
+      "E_F_eV": 0.3,
+      "reference_doi": "10.1038/s41586-023-06408-7"
+    }
+  ]
+}

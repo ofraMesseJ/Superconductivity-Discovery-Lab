@@ -1,0 +1,31 @@
+{
+  "title": "Ambient-Pressure High-Tc Superconductivity Frontiers: The 168 K Phonon-Stability Wall, Kramers-Kronig Dielectric Bounds, and 3D Quantum-Geometric Zero-Monopole Multipole Pairing",
+  "upload_type": "publication",
+  "publication_type": "article",
+  "description": "Automated symbolic-numerical falsification and 3D quantum-geometric validation suite auditing 36 ambient-pressure superconductivity candidates against RPA lattice softening, causal Kramers-Kronig dielectric bounds, all-pairs 3D Yukawa-Coulomb repulsion, size-consistent quantum multi-boson retardation, Landau-damping transparency windows, local-field RPA screening, and live arXiv/INSPIRE-HEP literature deduplication.",
+  "creators": [
+    {
+      "name": "ofraMesseJ",
+      "affiliation": "ofraMesseJ — FMPR & Neuro-Symbolic Physics Division"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "high-Tc superconductivity",
+    "quantum geometry",
+    "flat-band superconductivity",
+    "Kramers-Kronig bounds",
+    "zero-monopole multipole exciton",
+    "3D breathing-SOC Pyrochlore",
+    "3D Breathing-Lieb double perovskite",
+    "ofraMesseJ"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/ofraMesseJ/Superconductivity-Discovery-Lab",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

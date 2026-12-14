@@ -1,0 +1,229 @@
+{
+  "study": "Study III: 3D Polarization, Cartesian Bipolaron Stiffness & Material Sensitivity Audit",
+  "polarization_and_screening_20cubed": {
+    "perovskite_20cubed": {
+      "nk_grid": 20,
+      "ideal_flat_band_bandwidth_eV": 0.0,
+      "flat_bandwidth_meV": 144.0,
+      "isolation_gap_meV": 1324.73,
+      "mean_quantum_metric_tr_a2": 0.1364,
+      "chi_QQ_Gamma_eV_inv": 2.9088,
+      "chi_QQ_R_eV_inv": 1.7715,
+      "v_QQ_local_field_eV": 0.2065,
+      "eps_QQ_local_field": 1.6008,
+      "Im_Pi_QQ_Gamma": {
+        "0.10": 0.009226,
+        "0.90": 0.0,
+        "1.50": 0.0
+      },
+      "Im_Pi_QQ_R": {
+        "0.10": 2.984488,
+        "0.90": 0.0,
+        "1.50": 0.006183
+      }
+    },
+    "pyrochlore_20cubed": {
+      "nk_grid": 20,
+      "indirect_gap_meV": 849.49,
+      "direct_optical_gap_meV": 1712.69,
+      "chi_QQ_Gamma_eV_inv": 0.3227,
+      "chi_QQ_ZoneB_eV_inv": 0.3642,
+      "v_QQ_local_field_eV": 0.2851,
+      "eps_QQ_local_field": 1.1038,
+      "Im_Pi_QQ_Gamma": {
+        "0.60": 0.0,
+        "0.88": 6e-06,
+        "1.15": 0.070864,
+        "1.40": 0.269859
+      },
+      "Im_Pi_QQ_ZoneB": {
+        "0.60": 0.140838,
+        "0.88": 0.030219,
+        "1.15": 0.124751,
+        "1.40": 0.212814
+      }
+    }
+  },
+  "pyrochlore_cartesian_isotropy_error": 0.0,
+  "pyrochlore_108site_unified_grid": [
+    {
+      "lambda_bare_eV": 0.16,
+      "lambda_scr_eV": 0.145,
+      "eta_retardation": 0.1647,
+      "E_bind_retarded_meV": 54.64,
+      "stiffness_hbar2_over_Ma2_meV": 5.03,
+      "Tc_3D_HCB_XY_K": 58.5,
+      "Tc_3D_BEC_dep_K": 79.8,
+      "Tc_2D_BKT_control_K": 21.4,
+      "T_JT_static_K": 0.0,
+      "omega_coll_sq_ratio": 0.8944
+    },
+    {
+      "lambda_bare_eV": 0.18,
+      "lambda_scr_eV": 0.1631,
+      "eta_retardation": 0.1853,
+      "E_bind_retarded_meV": 70.72,
+      "stiffness_hbar2_over_Ma2_meV": 5.65,
+      "Tc_3D_HCB_XY_K": 65.7,
+      "Tc_3D_BEC_dep_K": 89.6,
+      "Tc_2D_BKT_control_K": 24.1,
+      "T_JT_static_K": 0.0,
+      "omega_coll_sq_ratio": 0.8812
+    },
+    {
+      "lambda_bare_eV": 0.2,
+      "lambda_scr_eV": 0.1812,
+      "eta_retardation": 0.2059,
+      "E_bind_retarded_meV": 86.11,
+      "stiffness_hbar2_over_Ma2_meV": 6.23,
+      "Tc_3D_HCB_XY_K": 72.5,
+      "Tc_3D_BEC_dep_K": 98.9,
+      "Tc_2D_BKT_control_K": 26.6,
+      "T_JT_static_K": 0.0,
+      "omega_coll_sq_ratio": 0.868
+    },
+    {
+      "lambda_bare_eV": 0.24,
+      "lambda_scr_eV": 0.2174,
+      "eta_retardation": 0.2471,
+      "E_bind_retarded_meV": 115.03,
+      "stiffness_hbar2_over_Ma2_meV": 7.3,
+      "Tc_3D_HCB_XY_K": 84.9,
+      "Tc_3D_BEC_dep_K": 115.8,
+      "Tc_2D_BKT_control_K": 31.1,
+      "T_JT_static_K": 0.0,
+      "omega_coll_sq_ratio": 0.8416
+    },
+    {
+      "lambda_bare_eV": 0.28,
+      "lambda_scr_eV": 0.2537,
+      "eta_retardation": 0.2883,
+      "E_bind_retarded_meV": 141.68,
+      "stiffness_hbar2_over_Ma2_meV": 8.24,
+      "Tc_3D_HCB_XY_K": 95.9,
+      "Tc_3D_BEC_dep_K": 130.8,
+      "Tc_2D_BKT_control_K": 35.1,
+      "T_JT_static_K": 0.0,
+      "omega_coll_sq_ratio": 0.8152
+    }
+  ],
+  "pyrochlore_finite_density_nu_p_scan": [
+    {
+      "nu_p": 0.1,
+      "R_sep_A": 7.49,
+      "Tc_3D_HCB_XY_K": 67.9,
+      "Tc_3D_BEC_dep_K": 71.0
+    },
+    {
+      "nu_p": 0.15,
+      "R_sep_A": 6.54,
+      "Tc_3D_HCB_XY_K": 75.3,
+      "Tc_3D_BEC_dep_K": 89.6
+    },
+    {
+      "nu_p": 0.2,
+      "R_sep_A": 5.94,
+      "Tc_3D_HCB_XY_K": 80.7,
+      "Tc_3D_BEC_dep_K": 104.2
+    },
+    {
+      "nu_p": 0.25,
+      "R_sep_A": 5.52,
+      "Tc_3D_HCB_XY_K": 84.9,
+      "Tc_3D_BEC_dep_K": 115.8
+    },
+    {
+      "nu_p": 0.3,
+      "R_sep_A": 5.19,
+      "Tc_3D_HCB_XY_K": 88.1,
+      "Tc_3D_BEC_dep_K": 124.9
+    },
+    {
+      "nu_p": 0.35,
+      "R_sep_A": 4.93,
+      "Tc_3D_HCB_XY_K": 90.4,
+      "Tc_3D_BEC_dep_K": 131.8
+    }
+  ],
+  "perovskite_3d_unified_grid": [
+    {
+      "lambda_bare_eV": 0.16,
+      "lambda_scr_eV": 0.1,
+      "Delta0_meV": 18.0,
+      "Tc_3D_K": 17.7,
+      "T_JT_static_K": 0.0,
+      "omega_coll_sq_ratio": 0.4185,
+      "SC_stable_and_beats_JT": true
+    },
+    {
+      "lambda_bare_eV": 0.18,
+      "lambda_scr_eV": 0.1124,
+      "Delta0_meV": 22.41,
+      "Tc_3D_K": 22.0,
+      "T_JT_static_K": 0.0,
+      "omega_coll_sq_ratio": 0.3458,
+      "SC_stable_and_beats_JT": true
+    },
+    {
+      "lambda_bare_eV": 0.2,
+      "lambda_scr_eV": 0.1249,
+      "Delta0_meV": 26.69,
+      "Tc_3D_K": 26.2,
+      "T_JT_static_K": 0.0,
+      "omega_coll_sq_ratio": 0.2732,
+      "SC_stable_and_beats_JT": true
+    },
+    {
+      "lambda_bare_eV": 0.24,
+      "lambda_scr_eV": 0.1499,
+      "Delta0_meV": 34.87,
+      "Tc_3D_K": 34.3,
+      "T_JT_static_K": 0.0,
+      "omega_coll_sq_ratio": 0.1278,
+      "SC_stable_and_beats_JT": true
+    },
+    {
+      "lambda_bare_eV": 0.28,
+      "lambda_scr_eV": 0.1749,
+      "Delta0_meV": 42.61,
+      "Tc_3D_K": 41.9,
+      "T_JT_static_K": 0.0,
+      "omega_coll_sq_ratio": -0.0176,
+      "SC_stable_and_beats_JT": false
+    }
+  ],
+  "pyrochlore_500_draw_audit": {
+    "n_draws": 500,
+    "median_Tc_3D_K": 55.5,
+    "mean_Tc_3D_K": 58.4,
+    "ci95_low_K": 34.8,
+    "ci95_high_K": 88.6,
+    "exceed_MgB2_39K_fraction": 0.914,
+    "exceed_LN2_77K_fraction": 0.154,
+    "room_temp_293K_survival_fraction": 0.0
+  },
+  "perovskite_500_draw_audit": {
+    "n_draws": 500,
+    "median_Tc_3D_K": 33.9,
+    "mean_Tc_3D_K": 31.9,
+    "ci95_low_K": 0.0,
+    "ci95_high_K": 45.4,
+    "exceed_MgB2_39K_fraction": 0.204,
+    "exceed_LN2_77K_fraction": 0.0,
+    "room_temp_293K_survival_fraction": 0.0
+  },
+  "candidate_stoichiometries": [
+    {
+      "survivor_id": "QGM-3D-Pyro-B2g",
+      "target_family": "Hole-doped 4d/5d breathing-pyrochlore oxides/chalcogenides (AA'B4X8, e.g., LiInRu4O8 / CuInOs4Se8 derivatives)",
+      "key_mechanism": "Strong 4d/5d SOC + tetrahedral breathing opens 849.5 meV indirect gap (1712.7 meV direct); B2g Friauf-cage multipole inside transparency window.",
+      "verification_method": "DFT+cRPA local-field screening eps_QQ + RIXS zero-monopole multipole dispersion"
+    },
+    {
+      "survivor_id": "QGM-3D-Perov-Eg",
+      "target_family": "B/B'-ordered double perovskites A2BB'X6 hosting closed-shell low-spin d^6 (Co3+/Rh3+) or d^10 (Ag+) A/B-cavity sites",
+      "key_mechanism": "Alternating B/B' hybridization opens >1.3 eV isolation gap; intra-ionic E_g crystal-field mode sits inside W_flat < hbar*Omega_exc < Delta_iso.",
+      "verification_method": "EELS/RIXS q->0 dipole-forbidden 0.90 eV E_g mode + THz superfluid stiffness scaling"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software or monograph, please cite it as below."
+title: "Superconductivity Discovery Lab: The 168 K Phonon-Stability Wall, Kramers-Kronig Dielectric Bounds, and 3D Quantum-Geometric Zero-Monopole Multipole Pairing"
+type: software
+authors:
+  - name: "ofraMesseJ"
+    website: "https://oframessej.com"
+license: MIT
+url: "https://oframessej.com/monographs/superconductivity-discovery-lab.html"
+repository-code: "https://github.com/ofraMesseJ/Superconductivity-Discovery-Lab"
+version: "1.0.0"
+date-released: "2026-12-14"
