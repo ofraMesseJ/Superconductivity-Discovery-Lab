@@ -5,6 +5,7 @@
 Authored by **ofraMesseJ — FMPR & Neuro-Symbolic Physics Division** · [Monograph Page](https://oframessej.com/monographs/superconductivity-discovery-lab.html) · [Compiled PDF](dist/ofraMesseJ-MON-09-Ambient-Superconductivity-Frontiers.pdf) · Contact: https://oframessej.com/#contact
 
 [![Verify Superconductivity Discovery Lab](https://github.com/ofraMesseJ/Superconductivity-Discovery-Lab/actions/workflows/verify.yml/badge.svg)](https://github.com/ofraMesseJ/Superconductivity-Discovery-Lab/actions/workflows/verify.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25191035.svg)](https://doi.org/10.5281/zenodo.25191035)
 
 ## Overview
 
